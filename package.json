@@ -8,9 +8,9 @@
     "test:update-refs": "node test/update-image-refs.mjs"
   },
   "devDependencies": {
-    "@types/handlebars": "^4.0.40",
     "@eslint/js": "^10.0.1",
-    "eslint": "^10.1.0",
+    "@types/handlebars": "^4.0.40",
+    "eslint": "^10.16.0",
     "globals": "^17.4.0"
   }
 }
